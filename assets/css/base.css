@@ -1,0 +1,271 @@
+/* =========================================
+   BASE.CSS — BIẾN TOÀN CỤC, RESET, UTILITY
+   ========================================= */
+
+/* 1. CSS VARIABLES */
+:root {
+  --color-primary: #e60000;
+  --color-primary-hover: #cc0000;
+  --color-secondary: #333333;
+  --text-color: #1a1a1a;
+  --text-light: #777777;
+  --bg-main: #ffffff;
+  --bg-gray: #f5f5f5;
+  --border-color: #ebebeb;
+  --color-success: #28a745;
+  --font-primary: "Roboto", sans-serif;
+  --container-width: 1200px;
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s ease;
+}
+
+/* 2. RESET */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 1rem = 10px */
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-size: 1.4rem;
+  line-height: 1.5;
+  color: var(--text-color);
+  background-color: var(--bg-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 3. LAYOUT */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* 4. TYPOGRAPHY UTILITIES */
+.text-red {
+  color: var(--color-primary) !important;
+}
+.text-green {
+  color: var(--color-success) !important;
+}
+.text-center {
+  text-align: center !important;
+}
+.fw-bold {
+  font-weight: 700 !important;
+}
+.fw-medium {
+  font-weight: 500 !important;
+}
+
+/* 5. SPACING UTILITIES */
+.section-padding {
+  padding: 40px 0;
+}
+.mt-2 {
+  margin-top: 2rem !important;
+}
+.mt-3 {
+  margin-top: 3rem !important;
+}
+.mt-5 {
+  margin-top: 5rem !important;
+}
+.mb-2 {
+  margin-bottom: 2rem !important;
+}
+.mb-3 {
+  margin-bottom: 3rem !important;
+}
+
+/* 6. BUTTONS */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 10px 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: all var(--transition-normal);
+  cursor: pointer;
+}
+
+.btn--primary {
+  background-color: var(--color-primary);
+  color: #fff;
+  border: 1px solid var(--color-primary);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  color: #fff;
+}
+
+.btn--outline {
+  border: 1px solid var(--border-color);
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+.btn--outline:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn--secondary {
+  background-color: var(--color-secondary);
+  color: #fff;
+  border: 1px solid var(--color-secondary);
+}
+
+.btn--secondary:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+/* 7. BADGE */
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  border-radius: 3px;
+}
+
+.badge--sale {
+  background-color: var(--color-primary);
+}
+.badge--new {
+  background-color: var(--color-success);
+}
+.badge--hot {
+  background-color: #ff6b00;
+}
+
+/* 8. BREADCRUMB (dùng chung nhiều trang) */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.4rem;
+  margin-bottom: 3rem;
+  color: var(--text-light);
+  flex-wrap: wrap;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-primary);
+}
+
+.breadcrumb .divider {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+.breadcrumb .current {
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+/* 9. TOAST NOTIFICATION */
+.toast-notification {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: var(--color-secondary);
+  color: #fff;
+  padding: 1.4rem 2.4rem;
+  border-radius: 6px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  z-index: 9999;
+  transform: translateY(100px);
+  opacity: 0;
+  transition: all 0.35s ease;
+  pointer-events: none;
+  max-width: 360px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.toast-notification.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.toast-notification.success {
+  background-color: var(--color-success);
+}
+.toast-notification.error {
+  background-color: var(--color-primary);
+}
+
+/* TOAST NOTIFICATION */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #333;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 1.4rem; /* Quy đổi từ 13px */
+  z-index: 9999;
+  transform: translateY(80px);
+  opacity: 0;
+  transition: 0.35s;
+  pointer-events: none;
+}
+
+.toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}

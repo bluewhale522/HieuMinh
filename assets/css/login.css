@@ -1,0 +1,133 @@
+/* =========================================
+   LOGIN CSS - TRANG ĐĂNG NHẬP / ĐĂNG KÝ
+   ========================================= */
+
+.auth-page {
+    background-color: var(--bg-gray);
+    min-height: calc(100vh - 400px); /* Đảm bảo form luôn giữ khoảng cách tốt với footer */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-wrapper {
+    background-color: #fff;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+/* Tab điều hướng Form */
+.auth-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.auth-tab {
+    flex: 1;
+    padding: 2rem 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-light);
+    background-color: #f9f9f9;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.auth-tab.active {
+    background-color: #fff;
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+/* Nội dung Form */
+.auth-content {
+    padding: 4rem;
+}
+
+.auth-form {
+    display: none; /* Ẩn mặc định, sẽ hiển thị bằng JS */
+    animation: fadeIn 0.4s ease;
+}
+
+.auth-form.active {
+    display: block; /* Chỉ hiện form có class active */
+}
+
+.auth-title {
+    font-size: 2.4rem;
+    color: var(--color-secondary);
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.auth-desc {
+    color: var(--text-light);
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Các trường nhập liệu (Inputs) */
+.form-group {
+    margin-bottom: 2rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+    color: var(--text-color);
+}
+
+.form-control {
+    width: 100%;
+    height: 48px;
+    padding: 0 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1.4rem;
+    transition: border-color var(--transition-fast);
+}
+
+.form-control:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(230, 0, 0, 0.1);
+}
+
+/* Nút bấm full chiều rộng */
+.btn-full {
+    width: 100%;
+    height: 48px;
+    font-size: 1.6rem;
+    margin-top: 1rem;
+}
+
+/* Tùy chọn dưới form đăng nhập */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+    font-size: 1.3rem;
+}
+
+.forgot-password {
+    color: var(--text-light);
+}
+
+.forgot-password:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+/* Responsive cho mobile */
+@media screen and (max-width: 480px) {
+    .auth-content {
+        padding: 2.5rem 2rem;
+    }
+}

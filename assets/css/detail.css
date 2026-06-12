@@ -1,0 +1,351 @@
+/* =========================================
+   DETAIL CSS - TRANG CHI TIẾT SẢN PHẨM
+   ========================================= */
+
+/* 1. BREADCRUMB (Đường dẫn) */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.4rem;
+    margin-bottom: 3rem;
+    color: var(--text-light);
+}
+
+.breadcrumb a:hover {
+    color: var(--color-primary);
+}
+
+.breadcrumb .divider {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+.breadcrumb .current {
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+/* 2. LAYOUT CHÍNH (2 Cột) */
+.product-detail__layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Chia 2 cột bằng nhau */
+    gap: 5rem;
+    align-items: start;
+}
+
+/* 3. CỘT TRÁI: GALLERY ẢNH */
+.gallery__main-img {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    background-color: var(--bg-gray);
+    aspect-ratio: 1 / 1; /* Cố định tỷ lệ ảnh vuông */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery__main-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.gallery__thumbnails {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto; /* Cho phép cuộn ngang nếu có quá nhiều ảnh nhỏ */
+}
+
+.thumbnail-item {
+    width: 80px;
+    height: 80px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    cursor: pointer;
+    overflow: hidden;
+    opacity: 0.6;
+    transition: var(--transition-fast);
+}
+
+.thumbnail-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Trạng thái khi hover hoặc được chọn (kết hợp với JS sau này) */
+.thumbnail-item:hover,
+.thumbnail-item.active {
+    opacity: 1;
+    border-color: var(--color-primary);
+}
+
+/* 4. CỘT PHẢI: THÔNG TIN SẢN PHẨM */
+.product-title {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+    margin-bottom: 1.5rem;
+    line-height: 1.3;
+}
+
+.product-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 2rem;
+    row-gap: 1rem;
+    font-size: 1.4rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.meta-rating {
+    color: #f59e0b; /* Màu vàng cam cho sao */
+}
+
+.meta-status strong {
+    font-weight: 600;
+}
+
+/* Khu vực Giá */
+.product-price-box {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.price-current {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.price-old {
+    font-size: 1.6rem;
+    color: var(--text-light);
+    text-decoration: line-through;
+}
+
+/* Tùy chọn Size */
+.variant-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.size-btn {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: #fff;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.size-btn:hover,
+.size-btn.active {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    font-weight: 700;
+    background-color: #fff5f5; /* Nền đỏ cực nhạt */
+}
+
+/* Hành động: Số lượng & Nút Mua */
+.product-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 3rem;
+    padding-top: 3rem;
+    border-top: 1px dashed var(--border-color);
+}
+
+.qty-control {
+    display: flex;
+    align-items: center;
+    height: 48px;
+}
+
+.qty-label {
+    margin-right: 1.5rem;
+    font-weight: 500;
+}
+
+.qty-btn {
+    width: 35px;
+    height: 100%;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-gray);
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qty-input {
+    width: 50px;
+    height: 100%;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.6rem;
+    /* Ẩn mũi tên tăng giảm mặc định của input number */
+    -moz-appearance: textfield;
+}
+
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.action-buttons {
+    display: flex;
+    flex: 1; /* Chiếm phần không gian còn lại */
+    gap: 1.5rem;
+}
+
+.btn-add-cart,
+.btn-buy-now {
+    flex: 1; /* Hai nút có độ rộng bằng nhau */
+    height: 48px;
+    font-size: 1.5rem;
+}
+
+/* Cam kết hiển thị dưới nút mua */
+.product-guarantees {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    background-color: var(--bg-gray);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.guarantee-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.guarantee-item i {
+    color: var(--color-success);
+    font-size: 1.6rem;
+}
+
+/* 5. TABS CHI TIẾT (MÔ TẢ, ĐÁNH GIÁ,...) */
+.product-detail__tabs-section {
+    margin-top: 6rem;
+    border-top: 1px solid var(--border-color);
+    padding-top: 2rem;
+}
+
+.tabs-nav {
+    display: flex;
+    gap: 4rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tab-btn {
+    padding: 1.5rem 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-light);
+    cursor: pointer;
+    position: relative;
+    transition: var(--transition-fast);
+}
+
+.tab-btn:hover {
+    color: var(--color-secondary);
+}
+
+.tab-btn.active {
+    color: var(--color-primary);
+}
+
+/* Tạo đường gạch chân màu đỏ cho Tab đang active */
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-primary);
+}
+
+.tabs-content {
+    padding: 3rem 0;
+}
+
+.tab-panel {
+    display: none; /* Ẩn toàn bộ nội dung tab */
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: var(--text-color);
+}
+
+.tab-panel.active {
+    display: block; /* Chỉ hiện panel có class active */
+    animation: fadeIn 0.4s ease; /* Hiệu ứng mờ dần khi chuyển tab */
+}
+
+/* 6. ANIMATION & RESPONSIVE */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive cho Tablet/Mobile: Chuyển lưới 2 cột thành 1 cột */
+@media screen and (max-width: 768px) {
+    .product-detail__layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .action-buttons {
+        flex-direction: column; /* Nút xếp chồng lên nhau trên mobile */
+    }
+
+    .product-guarantees {
+        grid-template-columns: 1fr; /* Cam kết xếp 1 cột dọc */
+    }
+
+    .tabs-nav {
+        gap: 2rem;
+        overflow-x: auto;
+        white-space: nowrap; /* Cuộn ngang nếu menu tab dài */
+    }
+}

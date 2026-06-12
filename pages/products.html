@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giày bóng đá chính hãng - HM SPORT</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="stylesheet" href="../assets/css/products.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__topbar">
+        <div class="container header__topbar-inner">
+          <p class="topbar__slogan">Đam mê sân cỏ - Chất lượng hàng đầu!</p>
+          <ul class="topbar__menu">
+            <li>
+              <a href="#"
+                ><i class="fa-solid fa-location-dot"></i> Hệ thống cửa hàng</a
+              >
+            </li>
+            <li>
+              <a href="#"><i class="fa-solid fa-phone"></i> 1900 8888</a>
+            </li>
+            <li>
+              <a href="#"
+                ><i class="fa-solid fa-headset"></i> Hỗ trợ khách hàng</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="header__main">
+        <div class="container header__main-inner">
+          <a href="../index.html" class="header__logo">
+            <img src="../assets/images/logo/logo.png" alt="HM SPORT Logo" />
+          </a>
+
+          <div class="header__search">
+            <form action="#" class="search-form">
+              <input
+                type="text"
+                class="search-input"
+                placeholder="Bạn cần tìm gì?"
+              />
+              <button type="submit" class="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="header__actions">
+            <div class="action-item">
+              <i class="fa-regular fa-user"></i>
+              <div class="action-content">
+                <span class="action-title">Tài khoản</span>
+                <a href="./login.html" class="action-link"
+                  >Đăng nhập / Đăng ký</a
+                >
+              </div>
+            </div>
+            <div class="action-item">
+              <a href="cart.html" class="cart-link">
+                <div class="cart-icon-wrapper">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                  <span class="cart-count">2</span>
+                </div>
+                <div class="action-content">
+                  <span class="action-title">Giỏ hàng</span>
+                  <strong class="cart-price">5.180.000đ</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="header__nav">
+        <div class="container header__nav-inner">
+          <div class="nav__category-btn">
+            <i class="fa-solid fa-bars"></i> DANH MỤC SẢN PHẨM
+          </div>
+          <ul class="nav__menu">
+            <li><a href="../index.html">TRANG CHỦ</a></li>
+            <li><a href="products.html" class="active">GIÀY BÓNG ĐÁ</a></li>
+            <li><a href="#">ÁO ĐẤU</a></li>
+            <li><a href="#">PHỤ KIỆN</a></li>
+            <li><a href="#">GĂNG TAY THỦ MÔN</a></li>
+            <li><a href="#">TIN TỨC</a></li>
+            <li><a href="#">LIÊN HỆ</a></li>
+            <li><a href="#" class="text-highlight">KHUYẾN MÃI</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main products-page section-padding">
+      <div class="container">
+        <div class="products__header">
+          <nav class="breadcrumb">
+            <a href="../index.html">Trang chủ</a>
+            <span class="divider">/</span>
+            <span class="current">Giày bóng đá</span>
+          </nav>
+
+          <div class="products__toolbar">
+            <div class="toolbar-item">
+              <label for="sort">Sắp xếp:</label>
+              <select id="sort" class="form-select">
+                <option value="newest">Mới nhất</option>
+                <option value="price-asc">Giá: Thấp đến cao</option>
+                <option value="price-desc">Giá: Cao đến thấp</option>
+                <option value="popular">Bán chạy nhất</option>
+              </select>
+            </div>
+            <div class="toolbar-item">
+              <label for="show">Hiển thị:</label>
+              <select id="show" class="form-select">
+                <option value="12">12</option>
+                <option value="24">24</option>
+                <option value="36">36</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="products__layout">
+          <aside class="products__sidebar filter-sidebar">
+            <div class="filter-group">
+              <h3 class="filter-title">DANH MỤC</h3>
+              <ul class="filter-list">
+                <li>
+                  <label class="custom-checkbox">
+                    <input type="checkbox" checked />
+                    <span class="checkmark"></span>
+                    Giày sân cỏ nhân tạo
+                  </label>
+                </li>
+                <li>
+                  <label class="custom-checkbox">
+                    <input type="checkbox" />
+                    <span class="checkmark"></span>
+                    Giày sân tự nhiên
+                  </label>
+                </li>
+                <li>
+                  <label class="custom-checkbox">
+                    <input type="checkbox" />
+                    <span class="checkmark"></span>
+                    Giày Futsal
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="filter-group">
+              <h3 class="filter-title">THƯƠNG HIỆU</h3>
+              <ul class="filter-list">
+                <li>
+                  <label class="custom-checkbox"
+                    ><input type="checkbox" /><span class="checkmark"></span
+                    >Nike (45)</label
+                  >
+                </li>
+                <li>
+                  <label class="custom-checkbox"
+                    ><input type="checkbox" /><span class="checkmark"></span
+                    >Adidas (42)</label
+                  >
+                </li>
+                <li>
+                  <label class="custom-checkbox"
+                    ><input type="checkbox" /><span class="checkmark"></span
+                    >Mizuno (23)</label
+                  >
+                </li>
+                <li>
+                  <label class="custom-checkbox"
+                    ><input type="checkbox" /><span class="checkmark"></span
+                    >Joma (10)</label
+                  >
+                </li>
+                <li>
+                  <label class="custom-checkbox"
+                    ><input type="checkbox" /><span class="checkmark"></span
+                    >Kamito (15)</label
+                  >
+                </li>
+                <li>
+                  <label class="custom-checkbox"
+                    ><input type="checkbox" /><span class="checkmark"></span
+                    >Puma (12)</label
+                  >
+                </li>
+                <li>
+                  <label class="custom-checkbox"
+                    ><input type="checkbox" /><span class="checkmark"></span
+                    >Khác (10)</label
+                  >
+                </li>
+              </ul>
+              <button class="btn-link">Xem thêm</button>
+            </div>
+
+            <div class="filter-group">
+              <h3 class="filter-title">KHOẢNG GIÁ</h3>
+              <div class="price-slider-container">
+                <input
+                  type="range"
+                  min="0"
+                  max="5000000"
+                  value="5000000"
+                  class="slider"
+                  id="priceRange"
+                />
+                <p class="price-value">0đ - 5.000.000đ</p>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h3 class="filter-title">LỌC THEO SIZE</h3>
+              <div class="size-grid">
+                <button class="size-btn">38</button>
+                <button class="size-btn active">39</button>
+                <button class="size-btn">40</button>
+                <button class="size-btn">41</button>
+                <button class="size-btn">42</button>
+                <button class="size-btn">43</button>
+                <button class="size-btn">44</button>
+              </div>
+              <button class="btn-link mt-2 text-red">Xóa lọc</button>
+            </div>
+          </aside>
+
+          <div class="products__content">
+            <div class="products__grid">
+              <div class="product-card">
+                <div class="product-card__badges">
+                  <span class="badge badge--sale">-10%</span>
+                </div>
+                <a href="detail.html" class="product-card__img-wrapper">
+                  <img
+                    src="../assets/images/products/shoe1.jpg"
+                    alt="Nike Mercurial"
+                    class="product-card__img"
+                  />
+                </a>
+                <div class="product-card__info">
+                  <span class="product-card__brand">Nike</span>
+                  <a href="detail.html" class="product-card__name"
+                    >Nike Mercurial Vapor 15 Academy TF</a
+                  >
+                  <div class="product-card__price">
+                    <span class="price-current text-red">2.690.000đ</span>
+                    <span class="price-old">2.990.000đ</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-card">
+                <a href="detail.html" class="product-card__img-wrapper">
+                  <img
+                    src="../assets/images/products/shoe3.jpg"
+                    alt="Adidas Predator"
+                    class="product-card__img"
+                  />
+                </a>
+                <div class="product-card__info">
+                  <span class="product-card__brand">Adidas</span>
+                  <a href="detail.html" class="product-card__name"
+                    >Adidas Predator Accuracy.1 TF</a
+                  >
+                  <div class="product-card__price">
+                    <span class="price-current text-red">3.290.000đ</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-card">
+                <a href="detail.html" class="product-card__img-wrapper">
+                  <img
+                    src="../assets/images/products/shoe4.jpg"
+                    alt="Mizuno Alpha"
+                    class="product-card__img"
+                  />
+                </a>
+                <div class="product-card__info">
+                  <span class="product-card__brand">Mizuno</span>
+                  <a href="detail.html" class="product-card__name"
+                    >Mizuno Alpha Elite AS</a
+                  >
+                  <div class="product-card__price">
+                    <span class="price-current text-red">2.890.000đ</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pagination">
+              <button class="page-btn">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">4</button>
+              <span class="page-dots">...</span>
+              <button class="page-btn">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__main">
+        <div class="container footer__grid">
+          <div class="footer__col footer__brand">
+            <img
+              src="../assets/images/logo/logo-footer.png"
+              alt="HM SPORT"
+              class="footer__logo"
+            />
+            <p class="footer__desc">
+              HM SPORT - Cung cấp các sản phẩm đồ đá bóng chính hãng, chất lượng
+              hàng đầu Việt Nam.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">VỀ CHÚNG TÔI</h4>
+            <ul class="footer__links">
+              <li><a href="#">Giới thiệu</a></li>
+              <li><a href="#">Hệ thống cửa hàng</a></li>
+              <li><a href="#">Chính sách bảo mật</a></li>
+              <li><a href="#">Điều khoản sử dụng</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">HỖ TRỢ KHÁCH HÀNG</h4>
+            <ul class="footer__links">
+              <li><a href="#">Hướng dẫn mua hàng</a></li>
+              <li><a href="#">Chính sách đổi trả</a></li>
+              <li><a href="#">Chính sách bảo hành</a></li>
+              <li><a href="#">Câu hỏi thường gặp</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col footer__contact">
+            <h4 class="footer__title">THÔNG TIN LIÊN HỆ</h4>
+            <ul>
+              <li><i class="fa-solid fa-phone"></i> Hotline: 1900 8888</li>
+              <li>
+                <i class="fa-solid fa-envelope"></i> Email: support@hmsport.vn
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i> Địa chỉ: 123 Đường ABC,
+                Quận 1, TP. HCM
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <p class="copyright">© 2026 HM SPORT. All rights reserved.</p>
+          <div class="payment-methods">
+            <i class="fa-brands fa-cc-visa"></i>
+            <i class="fa-brands fa-cc-mastercard"></i>
+            <i class="fa-brands fa-cc-paypal"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/products.js"></script>
+    <div class="toast" id="toast"></div>
+  </body>
+</html>
